@@ -6,9 +6,6 @@ Web3 기반으로 커뮤니티 활동을 하면 토큰을 주는 형식으로 �
 
 
 🧩 PLAN
-- [요구사항]
-- [기술스택]
-- [DB 설계]
-- [API 문서]
+- [Flow Chart](https://github.com/codestates-beb/beb-07-second--04/wiki/Flow-Chart)
 - [와이어프레임]
 - [프로토타입]
