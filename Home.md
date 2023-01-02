@@ -8,5 +8,5 @@ Web3 기반으로 커뮤니티입니다
 - [Flow Chart](https://github.com/codestates-beb/beb-07-second--04/wiki/Flow-Chart)
 - [와이어프레임](https://github.com/codestates-beb/beb-07-second--04/wiki/Wire-Frame)
 - [DB 설계]
-- [API] 
+- [API] 추후 Git Book 이용예정
 - [프로토타입]
