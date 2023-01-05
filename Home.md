@@ -47,5 +47,5 @@ Web3 기반으로 커뮤니티입니다
 🧩 PLAN
 - [Flow Chart](https://github.com/codestates-beb/beb-07-second--04/wiki/Flow-Chart)
 - [와이어프레임](https://github.com/codestates-beb/beb-07-second--04/wiki/Wire-Frame)
-- [API](https://snorlax.gitbook.io/api-docs/api/nft-api)
-- [프로토타입]
+- [API Docs](https://snorlax.gitbook.io/api-docs/api/nft-api)
+- [Smart Contract Docs](https://spiritual-launch-ed1.notion.site/Contract-Doc-5e87c35cd4b54b2ab1d9ca40dc86a7a1)
