@@ -1,11 +1,8 @@
 # 프로젝트 소개
 Web3 기반으로 만들어진 커뮤니티입니다 
 <br>게시글을 작성하거나 하는 커뮤니티 활동을 하면 토큰을 지급하고 
-<br>토큰을 사용해 NFT를 민팅해서 프로필 사진으로 사용하는 형식으로 커뮤니티를 구성했습니다.
+<br>토큰을 사용해 NFT를 만들고 프로필 사진으로 사용하는 커뮤니티를 구성했습니다.
 
-# 예시 페이지
-![image](https://user-images.githubusercontent.com/112463036/212092226-f749ee77-1d4a-4109-b8a5-08b91990f792.png)
-![Animation](https://user-images.githubusercontent.com/112463036/212094051-cd1b5efd-6283-481e-b063-b80b526b768a.gif)
 
 
 <br>
